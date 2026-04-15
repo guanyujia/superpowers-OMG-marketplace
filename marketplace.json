@@ -1,0 +1,22 @@
+ {                                                                                                                                                                                 
+    "name": "superpowers-omg-marketplace",                                                                                                                                        
+    "owner": {                                                                                                                                                                      
+      "name": "guanyujia"                                                                                                                                                           
+    },                                                                                                                                                                              
+    "metadata": {                                                                                                                                                                   
+      "description": "Customized superpowers - OMG flavor",                                                                                                                         
+      "version": "1.0.0"                                                                                                                                                            
+    },                                                                                                                                                                              
+    "plugins": [                                                                                                                                                                    
+      {                                                                                                                                                                             
+        "name": "superpowers-OMG",                                                                                                                                                  
+        "source": {                                                                                                                                                                 
+          "source": "url",                                                                                                                                                          
+          "url": "https://github.com/guanyujia/superpowers-OMG.git"                                                                                                                 
+        },                                                                                                                                                                          
+        "description": "Customized superpowers with OMG flavor",                                                                                                                    
+        "version": "5.0.7",                                                                                                                                                         
+        "strict": true                                                                                                                                                              
+      }                                                                                                                                                                             
+    ]                                                                                                                                                                               
+  }            
